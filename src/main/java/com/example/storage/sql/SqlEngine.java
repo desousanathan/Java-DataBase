@@ -19,7 +19,6 @@ import java.util.regex.Pattern;
  * - SELECT value FROM name WHERE key='k'
  * - DELETE FROM name WHERE key='k'
  *
- * This is intentionally tiny and for learning / demo purposes only.
  */
 public final class SqlEngine implements AutoCloseable {
     private final Path root;
